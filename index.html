@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio website of Daniella Odiase - Software Developer" />
+  <title>Daniella Odiase | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- ===== Header ===== -->
+  <header>
+    <div class="logo">Ngozi Daniella Odiase</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===== Hero Section ===== -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Hi, I'm <span>Ngozi Daniella Odiase</span> 👋</h1>
+      <p>A passionate <strong>Software Developer</strong> who loves turning ideas into code.</p>
+      <p>I build creative digital solutions using <strong>HTML, CSS, Python, JavaScript, and modern web technologies.</strong></p>
+      <div class="buttons">
+        <a href="#projects" class="btn primary">View My Work</a>
+        <a href="asset/ngozi_odiase.docx"  class="btn secondary" download>Download Resume</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About Section ===== -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <div class="about-container">
+      <img src="images/profile.jpg" alt="Daniella Odiase">
+      <div class="about-text">
+        <p>
+          I'm a Software Developer and a student at <strong>Brigham Young University</strong> passionate about technology and 
+          creativity.
+          I enjoy building digital experiences using programming Languages such as HTML, CSS and Javascript that 
+          solve problems, improve user experience and make life easier.
+        </p>
+        <p>My journey started with simple 
+          HTML pages, and slowly grew into developing applications using Python and APIs.
+          I enjoy working on projects that challenge me to grow, think critically, and communicate effectively.
+          I'm constantly exploring new ways to create meaningful digital solutions while improving my skills.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Projects Section ===== -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-row">
+      <div class="project-card">
+        <h3>Country Info CLI App</h3>
+        <p>A command-line app that displays detailed country information and real-time weather using the OpenWeatherMap API.</p>
+        <p class="tech">Python | API Integration</p>
+        <a href="https://github.com/Danny-912/country-info.git" class="btn small">View on GitHub</a>
+      </div>
+       
+        <div class="project-card">
+    <h3>Whitewater Rafting Website</h3>
+    <p>A responsive multi-page rafting website promoting adventure trips with engaging visuals and trip detials 
+      built with HTML and CSS.</p>
+      <p class="tech">HTML | CSS</p>
+    <a href="https://danny-912.github.io/Rafting/" target="_blank" class="btn small">
+        Live Demo</a>
+</div>
+
+     <div class="project-card">
+      <h3>The Jollof Showdown Website</h3>
+      <p>A fun and interactive website that compares different styles of Jollof rice, featuring country highlights, 
+        recipe sections, and a modern responsive layout.”</p>
+        <p class="tech">HTML | CSS | Javascript</p>
+        <a href="https://danny-912.github.io/Jollof-showdown/" target="_blank" class="btn small">Live Demo</a>
+     </div>
+
+     <div class="project-card">
+      <h3>Temple Album</h3>
+      <p>A responsive image gallery website featuring high-quality temple photos, optimized with semantic HTML and 
+        flexible CSS grid design for a smooth visual experience.”.</p>
+        <p class="tech">HTML | CSS</p>
+        <a href="https://danny-912.github.io/temple/" target="_blank" class="btn small">Live Demo</a>
+     </div>
+
+     <div class="project-card">
+      <h3>Form Website</h3>
+      <p>A simple and well-structured form website showcasing clean input fields, validation structure, and a 
+        responsive layout.</p>
+        <p class="tech">HTML | CSS</p>
+        <a href="https://danny-912.github.io/form/" target="_blank" class="btn small">Live Demo</a>
+     </div>
+     
+      <div class="project-card">
+        <h3>Shopping Cart Project</h3>
+        <p>A Python CLI shopping cart program that lets users interactively add products, update quantities, remove 
+          items, and view the total price. Designed to showcase programming logic, user input handling, and basic 
+          e-commerce functionality.</p>
+        <p class="tech">Python</p>
+        <a href="https://github.com/Danny-912/shopping-cart.git" class="btn small">View on GitHub</a>
+      </div>
+
+      <div class="project-card">
+        <h3>Data Analysis</h3>
+        <p>A Python program that reads CSV files, performs data cleaning, and calculates key metrics for analysis.</p>
+        <p class="tech">Python | CSV</p>
+        <a href="https://github.com/Danny-912/data-analysis.py" class="btn small">View on GitHub</a>
+      </div>
+    </div>
+  
+  </section>
+
+  <!-- ===== Skills Section ===== -->
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <span>🐍 Python</span>
+      <span>🌐 HTML</span>
+      <span>🎨 CSS</span>
+      <span>⚡ JavaScript</span>
+      <span>🧰 GitHub</span>
+      <span>🧩 Canva</span>
+      <span>💬 Communication</span>
+      <span>🤝 Teamwork</span>
+    </div>
+  </section>
+
+  <!-- ===== Contact Section ===== -->
+  <section id="contact">
+  <h2>Contact Me</h2>
+  <p>Get in touch with me for inquiries, collaborations, or questions about my projects.</p>
+
+  <form id="contact-form">
+    <label for="full-name">Full Name</label>
+    <input type="text" id="full-name" name="full-name" placeholder="Your Name" required>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" placeholder="Type your message here..." required></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+
+    <p>📧 <a href="mailto:daniellaodiase912@gmail.com">daniellaodiase912@gmail.com</a></p>
+    <p> <a href="https://github.com/danny-912" target="_blank">Github</a></p>
+  </section>
+  <script src="script.js" defer></script>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>© 2025 Daniella Odiase — Built with ❤️ using HTML, CSS and Javascript</p>
+    <p>&copy; <span id="year"></span> Ngozi Daniella Odiase</p>
+    <p>Last Modified: <span id="lastModified"></span></p>
+
+
+  <!-- JavaScript for automatic updates -->
+  <script>
+    // Set current year automatically
+    document.getElementById("year").textContent = new Date().getFullYear();
+    // Show last modified date
+    document.getElementById("lastModified").textContent = document.lastModified;
+  </script>
+  </footer>
+</body>
+</html>
